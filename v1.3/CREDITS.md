@@ -147,7 +147,7 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - steffcaffrey: [Giant Beer Glass](https://freesound.org/s/451659/)
 - surrey_film: [Eurofighter afterburner woomph](https://freesound.org/s/162242/)
 - SyntaxSeed: [Gas Torch Light](https://freesound.org/s/244229/)
-- tierrafilm: [ship horn very close](https://freesound.org/s/420716/)
+- tierrafilm@gmail.com: [ship horn very close](https://freesound.org/s/420716/)
 - Tim_Verberne: [Electric Screwdriver.wav](https://freesound.org/s/504962/)
 - trijohnstone: [sheet metal sound four: Bang.wav](https://freesound.org/s/547979/)
 - TRP: [200829 Sirens, distant, ambulence, police, urban echoes roof, stops 9am.flac](https://freesound.org/s/568814/), [180521 Police siren distant good reflections roof fireworks ms.flac](https://freesound.org/s/572365/), [Splashes big jumping in water rock down slide Di Manitoulin Island 05.mp3](https://freesound.org/s/574863/)
@@ -162,3 +162,5 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - Yin_Yang_Jake007: [Fridge Door.mp3](https://freesound.org/s/411885/)
 - Yoyodaman234: [Thunder3](https://freesound.org/s/267550/), [train door open 1a](https://freesound.org/s/341198/)
 <!-- /recordings -->
+- Pictures of the weapon board (`art/ui`): surfaces `fine_grained_wood` and `concrete_wall_008` by [Poly Haven](https://polyhaven.com), CC0.
+- Typeface Oxanium by the Oxanium Project Authors, [github.com/sevmeyer/oxanium](https://github.com/sevmeyer/oxanium), SIL Open Font License 1.1 (`art/ui/fonts/OFL.txt`).

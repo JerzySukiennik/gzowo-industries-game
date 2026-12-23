@@ -162,3 +162,5 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - Yin_Yang_Jake007: [Fridge Door.mp3](https://freesound.org/s/411885/)
 - Yoyodaman234: [Thunder3](https://freesound.org/s/267550/), [train door open 1a](https://freesound.org/s/341198/)
 <!-- /recordings -->
+- Pictures of the weapon board (`art/ui`): surfaces `fine_grained_wood` and `concrete_wall_008` by [Poly Haven](https://polyhaven.com), CC0.
+- Typeface Oxanium by the Oxanium Project Authors, [github.com/sevmeyer/oxanium](https://github.com/sevmeyer/oxanium), SIL Open Font License 1.1 (`art/ui/fonts/OFL.txt`).
