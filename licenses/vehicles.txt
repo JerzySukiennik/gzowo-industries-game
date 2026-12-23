@@ -2,12 +2,12 @@ Vehicles in the city
 
 The cars, trucks and buses are adapted from these 3D models, published under Creative Commons Attribution 4.0
 (https://creativecommons.org/licenses/by/4.0/). Changes: scaled to real length, interiors removed, simplified for
-distance, textures repacked, paint made recolourable, the bus repainted.
+distance, textures repacked, paint made recolourable, the bus repainted. Fronts, grilles, lamps and badges replaced by
+plain ones of our own, the cabs repainted. The names below are the titles of the original works.
 
 coupe: "'07 Generic Coupe - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/22abe5284d4c4b55920b8462eb24a8c1, CC BY 4.0
 sedan88: "88 American Sedan - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/8509a7f82665442592627940b7a1cfab, CC BY 4.0
 wagon80: "American 80s Station Wagon - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/680e4ad1090f4e738bbd46e618f3a01f, CC BY 4.0
-cts: "Cadillac CTS 2003 - Low Poly Model" by DanielZhabotinsky, https://sketchfab.com/3d-models/1b3c8d3f862e46608773c50aef1fea7e, CC BY 4.0
 compact95: "City Compact '95 - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/122a22d210234596ad23623588d0d166, CC BY 4.0
 pickup90: "Generic 90s light pickup - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/6c48c94be8974dc7a5932f697c0ba68f, CC BY 4.0
 suv: "Generic SUV - Low poly model" by DanielZhabotinsky, https://sketchfab.com/3d-models/2866efdfa943484391ef8313768e074d, CC BY 4.0
@@ -22,4 +22,3 @@ taxi: "2001 Crown Victoria Taxi Game Prop" by haoliu95, https://sketchfab.com/3d
 police: "2001 Crown Victoria Police Interceptor Game Prop" by haoliu95, https://sketchfab.com/3d-models/9f30d360cee343efb5a441978ddb57bd, CC BY 4.0
 bus: "Generic Town Bus" by own.guest, https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd, CC BY 4.0
 icecream: "Ice Cream Truck" by Koha.Ha, https://sketchfab.com/3d-models/57ba94f1def5409d8588a15d497e1368, CC BY 4.0
-mazda: "Mazda 3 Sedan  (.fbx)" by Bandit.545, https://sketchfab.com/3d-models/87208c2766804afea1466d9253d8a2f3, CC BY 4.0
