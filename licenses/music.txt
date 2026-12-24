@@ -1,17 +1,28 @@
 Music in public/music/free
 
-Changes: level adjusted, re-encoded as AAC. Licence: https://creativecommons.org/licenses/by/4.0/
+Changes: some songs shortened, level adjusted, re-encoded as AAC.
 
-"Soar" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/soar/
-"Clear Skies" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/clear-skies/
-"Ride The Wind" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/ride-the-wind/
-"Golden Hour" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/golden-hour/
-"Neon" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/neon/
-"Escape Velocity" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/escape-velocity/
-"Race The Sun" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/race-the-sun/
-"Simulacra" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/simulacra/
-"The Long Way Home" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/the-long-way-home/
-"Origami" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/origami/
-"Vibing Over Venus" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License https://creativecommons.org/licenses/by/4.0/ https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300005
-"Chill Wave" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License https://creativecommons.org/licenses/by/4.0/ https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048
-"Blip Stream" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License https://creativecommons.org/licenses/by/4.0/ https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500056
+"Soar" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/soar/ (https://creativecommons.org/licenses/by/4.0/)
+"Clear Skies" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/clear-skies/ (https://creativecommons.org/licenses/by/4.0/)
+"Ride The Wind" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/ride-the-wind/ (https://creativecommons.org/licenses/by/4.0/)
+"Golden Hour" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/golden-hour/ (https://creativecommons.org/licenses/by/4.0/)
+"Neon" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/neon/ (https://creativecommons.org/licenses/by/4.0/)
+"Escape Velocity" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/escape-velocity/ (https://creativecommons.org/licenses/by/4.0/)
+"Race The Sun" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/race-the-sun/ (https://creativecommons.org/licenses/by/4.0/)
+"Simulacra" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/simulacra/ (https://creativecommons.org/licenses/by/4.0/)
+"The Long Way Home" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/the-long-way-home/ (https://creativecommons.org/licenses/by/4.0/)
+"Origami" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/origami/ (https://creativecommons.org/licenses/by/4.0/)
+"Born Of The Sky" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/born-of-the-sky/ (https://creativecommons.org/licenses/by/4.0/)
+"Emergent" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/emergent/ (https://creativecommons.org/licenses/by/4.0/)
+"Pursuit" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/pursuit/ (https://creativecommons.org/licenses/by/4.0/)
+"Icarus" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/icarus-2019/ (https://creativecommons.org/licenses/by/4.0/)
+"Red" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/red/ (https://creativecommons.org/licenses/by/4.0/)
+"Juggernaut" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/juggernaut/ (https://creativecommons.org/licenses/by/4.0/)
+"Resonance" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/resonance/ (https://creativecommons.org/licenses/by/4.0/)
+"The Endurance" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/the-endurance/ (https://creativecommons.org/licenses/by/4.0/)
+"Starfire" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/starfire/ (https://creativecommons.org/licenses/by/4.0/)
+"Convergence" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/convergence/ (https://creativecommons.org/licenses/by/4.0/)
+"Electric Dreams" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/electric-dreams/ (https://creativecommons.org/licenses/by/4.0/)
+"Effervescence" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au https://www.scottbuckley.com.au/library/effervescence/ (https://creativecommons.org/licenses/by/4.0/)
+Music: "Nightchaser" by Shane Ivers - https://www.silvermansound.com https://www.silvermansound.com/free-music/nightchaser (https://creativecommons.org/licenses/by/4.0/)
+Music: "Cutting Edge" by Shane Ivers - https://www.silvermansound.com https://www.silvermansound.com/free-music/cutting-edge (https://creativecommons.org/licenses/by/4.0/)

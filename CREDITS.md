@@ -12,7 +12,7 @@ All film study materials are local and excluded from production.
 - People in the city, the body and clothes of the founder, and all recorded motions on foot: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT. See public/licenses/rocketbox.txt and motion.txt.
 - Vehicles: Sketchfab authors, CC BY 4.0, one line each in public/licenses/vehicles.txt.
 - Trees: scans and textures listed in public/licenses/polyhaven-trees.txt.
-- Free songs: Scott Buckley and Kevin MacLeod, CC BY 4.0, credit lines in public/licenses/music.txt. Other songs are store previews in the local prototype only and need a licence before a release.
+- Music: songs under CC BY or CC0 only, every one with its author, link and licence in public/licenses/music.txt.
 - Sounds, public/sound: cut and mixed from the recordings listed under "Recordings" below. The mixes are written down in art/sound/recipes.py.
 
 ## Coast
@@ -46,7 +46,6 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - Bird_man: [Big Splash.wav](https://freesound.org/s/316744/)
 - BlondPanda: [Car_Door_Closing_Dull_04](https://freesound.org/s/778421/)
 - BlueDelta: [Heavy Thunder Strike - no Rain - QUADRO.wav](https://freesound.org/s/446753/)
-- bozerikje: [Glass and chrystal ping ding](https://freesound.org/s/478038/)
 - breiti: [Metal Sheet Cabinet Hit against 50cmx50cmx200cm hollow Part 1.wav](https://freesound.org/s/342976/)
 - Breviceps: [Open fridge + fridge interior + close fridge](https://freesound.org/s/458402/)
 - BroAsis: [1000000003.aif](https://freesound.org/s/106853/)
@@ -73,7 +72,6 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - flood-mix: [Astoria NYC - N Train Approach Broadway Station - Night/Exterior](https://freesound.org/s/413384/), [Astoria NYC - Elevated train passes above, water droplets](https://freesound.org/s/413387/)
 - florianreichelt: [Shopping Street Ambience](https://freesound.org/s/451734/)
 - follytowers: [Big Tesla coil sound cut.wav](https://freesound.org/s/362975/), [high-voltage-discharge-2.wav](https://freesound.org/s/415962/)
-- foochie_foochie: [Kalimba (C-note)](https://freesound.org/s/331047/)
 - FunWithSound: [Wind Whipping By.wav](https://freesound.org/s/361487/)
 - G_M_D_THREE: [CANAL_STREET_NEW_YORK_A011.wav](https://freesound.org/s/424404/)
 - gpag1: [Small servo (arduino)](https://freesound.org/s/520514/)
@@ -81,7 +79,6 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - gzooropa: [chiavistello.wav](https://freesound.org/s/191095/)
 - ikbenraar: [F16 fighter jet start up.aif](https://freesound.org/s/322178/)
 - JamesCato101: [BricksFalling_OWI.wav](https://freesound.org/s/542330/)
-- jhumbucker: [Wine glass tinkles](https://freesound.org/s/193823/)
 - johnnyguitar01: [Trafalgar St Car Park Brighton.wav](https://freesound.org/s/416212/)
 - JoontheFloof: [Relay 3](https://freesound.org/s/740253/)
 - JPBILLINGSLEYJR: [One car passing by](https://freesound.org/s/465397/)
@@ -144,7 +141,6 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - SpliceSound: [NYC exterior ambience, Myrtle-Broadway, traffic, elevated trains, moderate walla.wav](https://freesound.org/s/260192/)
 - squareal: [Car Crash](https://freesound.org/s/237375/)
 - sribubba: [Circuit Breaker 1 SP.wav](https://freesound.org/s/130152/), [Circuit Breaker 2 DP.wav](https://freesound.org/s/130153/), [Circuit Breaker 3 DP.wav](https://freesound.org/s/130154/)
-- steffcaffrey: [Giant Beer Glass](https://freesound.org/s/451659/)
 - surrey_film: [Eurofighter afterburner woomph](https://freesound.org/s/162242/)
 - SyntaxSeed: [Gas Torch Light](https://freesound.org/s/244229/)
 - tierrafilm@gmail.com: [ship horn very close](https://freesound.org/s/420716/)
@@ -163,4 +159,30 @@ Every sound of the game is made of these recordings from [Freesound](https://fre
 - Yoyodaman234: [Thunder3](https://freesound.org/s/267550/), [train door open 1a](https://freesound.org/s/341198/)
 <!-- /recordings -->
 - Pictures of the weapon board (`art/ui`): surfaces `fine_grained_wood` and `concrete_wall_008` by [Poly Haven](https://polyhaven.com), CC0.
-- Typeface Oxanium by the Oxanium Project Authors, [github.com/sevmeyer/oxanium](https://github.com/sevmeyer/oxanium), SIL Open Font License 1.1 (`art/ui/fonts/OFL.txt`).
+- Typeface Oxanium by the Oxanium Project Authors, [github.com/sevmeyer/oxanium](https://github.com/sevmeyer/oxanium), SIL Open Font License 1.1 (`public/licenses/oxanium.txt`).
+- Typeface Michroma by the Michroma Project Authors, [github.com/googlefonts/Michroma-font](https://github.com/googlefonts/Michroma-font), SIL Open Font License 1.1 (`public/licenses/michroma.txt`).
+
+## Sound of the nanotech suit
+
+Recordings from Freesound, all CC0 1.0.
+
+<!-- nano -->
+- bassimat: [Rice grains poured into a cup recorded with contact microphone](https://freesound.org/s/823855/)
+- bassmosphere: [A relay switch being activated.](https://freesound.org/s/384698/)
+- benjammin2006: [Rainstick (Stereo)](https://freesound.org/s/235966/)
+- beskhu: [ball bearing lng.wav](https://freesound.org/s/273906/)
+- breadparticles: [squishing gel between hands](https://freesound.org/s/575333/)
+- cbird1057: [Dry Ice On Oven Rack](https://freesound.org/s/453299/)
+- dynamique: [Small metal objects moving](https://freesound.org/s/554733/)
+- felix.blume: [Electrical vibration of an electric transformer box](https://freesound.org/s/155834/)
+- HighWaistedPants: [wet clay thud](https://freesound.org/s/847272/)
+- Karomasa: [pindrop.wav](https://freesound.org/s/262359/)
+- martinimeniscus: [sand pour on metal FF679.aif](https://freesound.org/s/199363/)
+- mincedbeats: [Gel Squelches.wav](https://freesound.org/s/593990/)
+- qubodup: [Ball of Whacks - Magnet clicks](https://freesound.org/s/189315/)
+- thecityrings: [dropping pins](https://freesound.org/s/128605/)
+- thecoug: [BowedCymbal.wav](https://freesound.org/s/436678/)
+- Timmeh515: [Little Metal Piece Drop](https://freesound.org/s/413300/)
+- tt_runscript: [Contactor/motor overload relay noises](https://freesound.org/s/807384/)
+- Vrymaa: [Ice - Lake fractures](https://freesound.org/s/737896/)
+<!-- /nano -->
