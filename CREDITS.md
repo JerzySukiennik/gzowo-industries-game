@@ -17,7 +17,7 @@ All film study materials are local and excluded from production.
 
 ## Coast
 
-- Poly Haven (CC0): grounds `rock_face_03`, `cliff_side`, `aerial_grass_rock`, `coast_sand_rocks_02`, `aerial_rocks_02` (graded and packed by `art/coast/ground.py`); scans `namaqualand_cliff_01`, `namaqualand_cliff_02`, `mountainside`, `namaqualand_boulder_02`, `namaqualand_boulder_03` (thinned by `art/coast/rocks.py`). The coast around the workshop.
+- Poly Haven (CC0): grounds `rock_face_03`, `cliff_side`, `aerial_grass_rock`, `coast_sand_rocks_02`, `aerial_rocks_02` (graded and packed by `art/coast/ground.py`). The rock of the workshop.
 - Clouds: our own, marched by `art/sky/bake.mjs`.
 
 ## City

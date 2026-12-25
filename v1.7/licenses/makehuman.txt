@@ -1,0 +1,4 @@
+Head of the founder
+
+Base mesh hm08, three macro targets, and the game engine rig with its weights: MakeHuman and MPFB, CC0 1.0. The base mesh credits Data Collection AB, Joel Palmius and Jonas Hauquier.
+The body and the clothes are from Microsoft Rocketbox, see rocketbox.txt.

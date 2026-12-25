@@ -1,0 +1,6 @@
+Recorded human motion (public/motion/founder.bin, made by art/motion/build.py)
+
+Source: Microsoft Rocketbox avatar library, https://github.com/microsoft/Microsoft-Rocketbox, motion capture animations
+Files: m_walk_slow_02, m_walk_neutral, m_walk_fast_02, m_run_slow_02, m_run_neutral, m_run_fast_01, m_idle_neutral_04
+Changes: cut to one stride, aligned by the landing of the feet, feet separated from the body, resampled and packed.
+Copyright (c) 2020 Microsoft, MIT License. The full text is in rocketbox.txt.
