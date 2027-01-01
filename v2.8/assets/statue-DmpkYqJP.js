@@ -1,4 +1,4 @@
-import{Bt as e,Cn as t,En as n,Ht as r,Nn as i,Ot as a,Qt as o,St as s,Tt as c,Vt as l,Wt as u,_ as d,b as f,cn as p,en as m,g as h,gt as g,h as _,it as v,jn as y,mn as b,nn as x,on as S,tn as C,v as w,vn as T,yn as E}from"./index-BIuu2NAd.js";var D=`
+import{Bt as e,Cn as t,En as n,Ht as r,Nn as i,Ot as a,Qt as o,St as s,Tt as c,Vt as l,Wt as u,_ as d,b as f,cn as p,en as m,g as h,gt as g,h as _,it as v,jn as y,mn as b,nn as x,on as S,tn as C,v as w,vn as T,yn as E}from"./index-DuoMhDxI.js";var D=`
 in vec4 color; in vec2 uv1; uniform mat4 home; uniform vec3 low, size; out vec3 vP; out vec3 vN; out vec2 vUV; out vec2 vPlate; flat out vec2 vKind; out vec2 vHow; invariant gl_Position;
 void main(){ vP=low+position*size; vN=normal; vUV=uv; vPlate=uv1*.01; vKind=floor(color.rb*255.+.5); vHow=color.ga; gl_Position=projectionMatrix*viewMatrix*vec4((home*vec4(vP,1.)).xyz,1.); }`,O=`
 precision highp float;
